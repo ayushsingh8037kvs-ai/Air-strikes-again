@@ -1,0 +1,6 @@
+{
+  "name": "Air Strike 3D: Skies of Valor",
+  "description": "High-octane 3D top-down arcade sky combat game featuring modular jet customization, diverse named enemy aircraft, interchangeable missiles, and dynamic sunny to rainy weather cycles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
